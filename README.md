@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi there, I'm Nick 👋
+
+- 🔭 Currently building Nexus PHP
+
 
 <!--
 **nickchtz/nickchtz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
