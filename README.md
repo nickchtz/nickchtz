@@ -1,6 +1,7 @@
 ## Hi there, I'm Nick 👋
 
 - 🔭 Currently building Nexus PHP
+- 💼 Currently working on the Channel 8 Greece site
 
 
 <!--
